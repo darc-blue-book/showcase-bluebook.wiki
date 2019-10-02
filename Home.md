@@ -12,10 +12,13 @@ https://portal.azure.com/#@csabameszarosyahoocom.onmicrosoft.com/resource/subscr
 This shall be replaced by the subscription from the Hackaton.
 
 
-## The skeleton generator
+## jHipster
 https://spring.io/blog/2015/02/10/introducing-jhipster
 
-The properties of the backend
+ON developing react and boot in jHipster
+https://github.com/jhipster/jhipster-sample-app-react
+
+The properties of the backend spring boot
 https://www.jhipster.tech/common-application-properties/
 
 
