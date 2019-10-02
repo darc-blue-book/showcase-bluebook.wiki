@@ -32,6 +32,11 @@ Spring boot 2.1 service with Spring Security for React access
 ## Web Frontend
 https://www.jhipster.tech/using-react/
 
+## The editor
+https://www.primefaces.org/primereact/#/editor
+
+Generates html document, which can be saved in the mongo db.
+
 
 
 
