@@ -3,6 +3,24 @@ This page collects all the useful links, that should be consulted when reviewing
 ## The skeleton generator
 https://spring.io/blog/2015/02/10/introducing-jhipster
 
+```
+? Which *type* of application would you like to create? Monolithic application (recommended for simple projects)
+? What is the base name of your application? bluebook
+? What is your default Java package name? showcase.bluebook
+? Do you want to use the JHipster Registry to configure, monitor and scale your application? No
+? Which *type* of authentication would you like to use? JWT authentication (stateless, with a token)
+? Which *type* of database would you like to use? MongoDB
+? Do you want to use the Spring cache abstraction? No - Warning, when using an SQL database, this will disable the Hibernate 2nd level cache!
+? Would you like to use Maven or Gradle for building the backend? Maven
+? Which other technologies would you like to use? (Press <space> to select, <a> to toggle all, <i> to invert selection)
+? Which *Framework* would you like to use for the client? React
+? Would you like to use a Bootswatch theme (https://bootswatch.com/)? Cerulean
+? Choose a Bootswatch variant navbar theme (https://bootswatch.com/)? Dark
+? Would you like to enable internationalization support? No
+? Besides JUnit and Jest, which testing frameworks would you like to use? (Press <space> to select, <a> to toggle all, <i> to invert selection)
+? Would you like to install other generators from the JHipster Marketplace? No
+```
+
 ## The database
 Mongo DB hosted on Azure Cosmos
 * https://docs.microsoft.com/en-us/java/azure/spring-framework/configure-spring-data-mongodb-with-cosmos-db?view=azure-java-stable
