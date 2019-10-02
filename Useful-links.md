@@ -3,6 +3,11 @@ This page collects all the useful links, that should be consulted when reviewing
 ## The skeleton generator
 https://spring.io/blog/2015/02/10/introducing-jhipster
 
+The properties of the backend
+https://www.jhipster.tech/common-application-properties/
+
+
+The presets used when generating the application
 ```
 ? Which *type* of application would you like to create? Monolithic application (recommended for simple projects)
 ? What is the base name of your application? bluebook
