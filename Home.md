@@ -42,6 +42,8 @@ The presets used when generating the application
 Mongo DB hosted on Azure Cosmos
 * https://docs.microsoft.com/en-us/java/azure/spring-framework/configure-spring-data-mongodb-with-cosmos-db?view=azure-java-stable
 * https://www.jhipster.tech/using-mongodb/
+* dev is accessing the mongo database on the Azure subscription on 
+https://portal.azure.com/#@csabameszarosyahoocom.onmicrosoft.com/resource/subscriptions/ee46e542-fbff-4bf1-9ef3-5b280952c252/resourceGroups/WithDB/providers/Microsoft.DocumentDb/databaseAccounts/abax-cosmos-account/overview
 
 ## The backend
 Spring boot 2.1 service with Spring Security for React access
