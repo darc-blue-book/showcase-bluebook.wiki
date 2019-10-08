@@ -11,3 +11,12 @@ The start the npm only with the the webpack dev setup
 `npm start`
 
 enjoy your hot deployed javescript changes on: http://localhost:9000
+
+***
+
+If you want to update the image on dockerhub, run the following
+
+* `./mvnw package -DskipTests jib:dockerBuild`
+* `docker tag XXXXXX9407165a162b abaxsoraszem/bluebook:latest`
+* `docker push abaxsoraszem/bluebook`
+
